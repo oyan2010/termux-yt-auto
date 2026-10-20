@@ -1,0 +1,30 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Google OAuth & YouTube API secrets (STRICTLY PRIVATE)
+secrets/
+client_secret*.json
+token*.json
+cred.zip
+Termux_YT_Auto.zip
+*.zip
+*.tar.gz
+
+# Database & Temporary render files
+db.sqlite3
+temp/
+nul
+
+# Local settings override
+config.json
+
+# Environments & IDE
+.env
+.venv
+env/
+venv/
+.idea/
+.vscode/
+.DS_Store

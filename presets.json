@@ -1,0 +1,52 @@
+{
+    "presets": [
+        {
+            "name": "Cinematic Dark",
+            "brightness": -0.08,
+            "contrast": 1.15,
+            "saturation": 1.08,
+            "vignette": true,
+            "ticker_text": "یہ ویڈیو صرف تعلیمی مقاصد کے لیے ہے",
+            "ticker_font_size": 42,
+            "ticker_color": "#FFFFFF",
+            "overlay_image": "",
+            "overlay_position": "top-right",
+            "overlay_scale": 150,
+            "bg_music_volume": 0.5,
+            "ghost_overlay": false,
+            "auto": true
+        },
+        {
+            "name": "Bright Natural",
+            "brightness": 0.02,
+            "contrast": 1.05,
+            "saturation": 1.1,
+            "vignette": false,
+            "ticker_text": "",
+            "ticker_font_size": 40,
+            "ticker_color": "#FFFFFF",
+            "overlay_image": "",
+            "overlay_position": "top-right",
+            "overlay_scale": 150,
+            "bg_music_volume": 0.4,
+            "ghost_overlay": false,
+            "auto": true
+        },
+        {
+            "name": "Cinematic overlayed",
+            "brightness": -0.015,
+            "contrast": 1.48,
+            "saturation": 1.75,
+            "vignette": true,
+            "ticker_text": "ویڈیو کو بنانے میں کافی وقت لگتا ہے، براہے مہربانی ویڈیو پوری دیکھے اور چینل کو سبسکرائب کریں۔ شکریہ ",
+            "ticker_font_size": 86,
+            "ticker_color": "#FFFFFF",
+            "overlay_image": "—Pngtree—subscribe click the reminder icon_8704821.png",
+            "overlay_position": "bottom-right",
+            "overlay_scale": 268,
+            "bg_music_volume": 0.5,
+            "ghost_overlay": true,
+            "auto": true
+        }
+    ]
+}

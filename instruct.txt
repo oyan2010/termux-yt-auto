@@ -1,0 +1,19 @@
+✅ Solution 1 (Best): Use libass subtitles (proper rendering)
+
+Instead of drawtext, use ASS subtitles — they support Urdu perfectly.
+
+Steps:
+Create a .ass subtitle file
+Use a proper Urdu font (like Noto Nastaliq Urdu)
+Burn it with FFmpeg
+Example .ass file:
+[Script Info]
+ScriptType: v4.00+
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, Alignment
+Style: Default,Noto Nastaliq Urdu,40,&H00FFFFFF,2
+
+[Events]
+Format: Start, End, Style, Text
+Dialogue: 0:00:00.00,0:00:05.00,Default,یہ ایک ٹیسٹ ہے
