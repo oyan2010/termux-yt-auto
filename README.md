@@ -36,3 +36,7 @@ An automated YouTube creation and publishing engine engineered to run on **Termu
    ```bash
    python main.py
    ```
+
+## Responsible use
+
+YouTube automation for your own channel/content only. Respect platform terms and copyright; do not use it for spam, impersonation or artificial engagement.
